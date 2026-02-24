@@ -1,0 +1,5 @@
+{
+  "name": "Shadow Lane",
+  "description": "A noir-style arcade infinite runner where you control a shadow cast from a bridge to dodge traffic below. Features combo systems, dynamic weather, and high-energy arcade aesthetics.",
+  "requestFramePermissions": []
+}
